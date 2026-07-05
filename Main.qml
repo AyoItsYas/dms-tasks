@@ -23,7 +23,7 @@ PluginComponent {
         var toast = argumentsArray.pop(-1);
         var message = argumentsArray.join(" ");
 
-        console.error('pluginId > ' + root.pluginId + ': ' + message);
+        console.error(root.pluginId + ': ' + message);
         if (toast)
             ToastService.showError("Tasks: " + message);
     }
@@ -190,8 +190,8 @@ PluginComponent {
 
                 helperProcess.json = json || {};
             } catch (e) {
-                root.logError("JSON parse error:", e);
-                root.logError("Raw output:", output);
+                root.logError("JSON parse error. Raw output:", output);
+                return;
             }
 
             running = false;
