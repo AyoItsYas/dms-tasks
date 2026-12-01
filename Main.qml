@@ -11,6 +11,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 import "."
 
@@ -385,7 +386,7 @@ PluginComponent {
         Column {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 name: "task_alt"
                 size: Theme.fontSizeMedium
                 color: Theme.primary
@@ -403,7 +404,7 @@ PluginComponent {
             showCloseButton: true
             spacing: Theme.spacingXS
 
-            DankTooltipV2 {
+            DTooltipV2 {
                 id: tooltip
             }
 
@@ -429,7 +430,7 @@ PluginComponent {
                         border.color: Theme.surfaceVariantText
                         radius: Theme.cornerRadius
 
-                        DankIcon {
+                        DIcon {
                             anchors.centerIn: parent
                             name: "close"
                             size: 14
@@ -458,7 +459,7 @@ PluginComponent {
                         border.color: Theme.surfaceVariantText
                         radius: Theme.cornerRadius
 
-                        DankIcon {
+                        DIcon {
                             anchors.centerIn: parent
                             name: "check"
                             size: 14
@@ -592,7 +593,7 @@ PluginComponent {
                         color: "transparent"
                         anchors.verticalCenter: parent.verticalCenter
 
-                        DankIcon {
+                        DIcon {
                             id: refreshIcon
                             name: "refresh"
                             size: Theme.fontSizeSmall
@@ -847,7 +848,7 @@ PluginComponent {
 
                                                 property bool completed: taskRow.modelData.completed
 
-                                                DankIcon {
+                                                DIcon {
                                                     id: checkmark
                                                     anchors.fill: parent
                                                     anchors.margins: 0
@@ -869,7 +870,7 @@ PluginComponent {
 
                                             // repeat
 
-                                            DankIcon {
+                                            DIcon {
                                                 anchors.verticalCenter: parent.verticalCenter
                                                 anchors.margins: 0
                                                 name: "repeat"
