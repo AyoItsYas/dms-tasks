@@ -3,6 +3,7 @@
 	"name": "Tasks",
 	"description": "A simple plugin to manage CalDav To-Do events or tasks.",
 	"version": "1.1.5",
+	"requires_dms": ">=2.0.0",
 	"author": "Yasiru Dharmathilaka <yasiru.dharmathilaka@gmail.com>",
 	"icon": "task_alt",
 	"type": "widget",
