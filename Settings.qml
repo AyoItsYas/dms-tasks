@@ -11,6 +11,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -101,7 +102,7 @@ PluginSettings {
         defaultValue: false
     }
 
-    DankButton {
+    DButton {
         enabled: !root.loading
         width: parent.width
         text: "Validate Settings"
